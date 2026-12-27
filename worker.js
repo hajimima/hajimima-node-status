@@ -1,0 +1,1 @@
+export default { async fetch(req){ const u=new URL(req.url); if(u.pathname==='/health') return Response.json({status:'ok',node:'hajimima'}); return new Response('<!doctype html><title>hajimima node</title><h1>hajimima node</h1><p>status: ok</p>',{headers:{'content-type':'text/html'}}); } };
